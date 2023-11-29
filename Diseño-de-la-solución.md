@@ -11,3 +11,5 @@ Ilustra la estructura del software, incluyendo el código en el ESP32, que se en
 
 ## Diagrama de flujo general del proyecto
 
+![image](https://github.com/BreanMS/AirGuard-Monitoreo-de-la-Calidad-del-Aire-con-ESP32/assets/73721708/d66a680f-8411-49f1-af1c-be0b89888912)
+

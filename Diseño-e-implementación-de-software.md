@@ -1,7 +1,7 @@
 ## Boot
 Este código se encarga de conectar automáticamente la ESP32 a una red WiFi especificada en el arranque. Es especialmente útil para proyectos que requieren conectividad inalámbrica y necesitan establecer la conexión WiFi de manera automática al encender el dispositivo.
 
-![boot](https://github.com/BreanMS/AirGuard-Monitoreo-de-la-Calidad-del-Aire-con-ESP32/assets/73721708/1fd48954-cb51-443e-89ee-b91091e23e9e)
+![boot](https://github.com/BreanMS/AirGuard-Monitoreo-de-la-Calidad-del-Aire-con-ESP32/assets/73721708/b93cb89d-323a-4391-aca2-b8b237a2deed)
 
 ## Ejecucion Principal del Programa
 ![main](https://github.com/BreanMS/AirGuard-Monitoreo-de-la-Calidad-del-Aire-con-ESP32/assets/73721708/609e3de9-274f-49e8-9408-05506a50c361)

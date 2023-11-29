@@ -1,5 +1,6 @@
 ## Integrantes
 * Brean Andrés Muñoz
+* Neyder Ronaldo Roa Cubides
 
 ## Descripción y/o Introducción
 El proyecto AirGuard utiliza el módulo ESP32 para crear un sistema de monitoreo de la calidad del aire, proporcionando información en tiempo real sobre los niveles de contaminantes. Este enfoque innovador aborda la problemática ambiental y ofrece una solución tecnológica para mejorar la calidad del aire en entornos diversos.
@@ -27,6 +28,9 @@ El proyecto AirGuard utiliza el módulo ESP32 para crear un sistema de monitoreo
 
 Este proyecto, mediante el uso de la tecnología ESP32, ofrece una solución efectiva y accesible para monitorear y mejorar la calidad del aire. Agradecemos la oportunidad de presentar nuestra iniciativa y esperamos contribuir positivamente al bienestar ambiental y social.
 
+## Banner
 https://www.youtube.com/watch?v=ckmXAIyRj6k
+
+## Vídeo del proyecto
 ![air_banner](https://github.com/BreanMS/AirGuard-Monitoreo-de-la-Calidad-del-Aire-con-ESP32/assets/73721708/3289f476-8ca2-4c37-807c-8eae033b4c88)
 

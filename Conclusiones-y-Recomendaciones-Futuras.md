@@ -10,7 +10,7 @@ El desarrollo del proyecto de monitoreo de calidad del aire con ESP32 y el dise�
 
 3. **Interfaz de Usuario Intuitiva:** La creación de una interfaz de usuario clara y efectiva contribuyó a la accesibilidad y usabilidad del sistema, facilitando la interpretación de datos por parte de los usuarios.
 
-**Recomendaciones para Trabajos Futuros:**
+**Recomendaciones para Trabajos Futuros**
 
 Considerando la experiencia obtenida durante el desarrollo del proyecto, se sugieren las siguientes recomendaciones para trabajos futuros:
 
@@ -20,15 +20,14 @@ Considerando la experiencia obtenida durante el desarrollo del proyecto, se sugi
 
 3. **Expansión de Conectividad:** Evaluar la posibilidad de ampliar la conectividad del sistema, permitiendo la transmisión de datos a plataformas en la nube para un acceso remoto más fácil.
 
-5. **Desarrollo de Aplicaciones Móviles:** Considerar el desarrollo de aplicaciones móviles dedicadas para una experiencia de usuario más completa y accesible.
+4. **Desarrollo de Aplicaciones Móviles:** Considerar el desarrollo de aplicaciones móviles dedicadas para una experiencia de usuario más completa y accesible.
 
+5. **Mejoras en la fase de diseño de la PCB y Carcasa:** Evaluar posibilidades de mejora en el diseño de rutas de la PCB e implementar una mejoras en medición para la obtencion de una carcasa adecuada para el proyecto, además, se sugiere un mejor uso de herramientas para perfeccionar el diseño de los cortes que compondrían una carcasa con Madera MDF.   
 **Referentes:**
 
 Durante el desarrollo de este proyecto, nos inspiramos en las siguientes referencias y recursos:
 
 1. [Documento Técnico de ESP32](https://www.espressif.com/sites/default/files/documentation/esp32_technical_reference_manual_en.pdf)
 2. [Fusion 360 de Autodesk](https://www.autodesk.com/products/fusion-360/overview)
-4. [Sensores de Calidad del Aire Avanzados](https://www.ejemplo.com/sensores-calidad-aire)
-5. [Plataformas de Monitoreo Ambiental en Tiempo Real](https://www.ejemplo.com/plataformas-monitoreo-ambiental)
 
 Estos referentes fueron fundamentales para nuestra investigación y desarrollo, guiándonos en la toma de decisiones y brindándonos ideas innovadoras para la implementación de nuestro proyecto.

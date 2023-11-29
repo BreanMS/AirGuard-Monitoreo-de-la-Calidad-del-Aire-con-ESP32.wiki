@@ -22,3 +22,5 @@ Al enviar nuestro diseño al labaratorio de mecatronica para la realizacion de l
 ![Corte¡MDF](https://github.com/BreanMS/AirGuard-Monitoreo-de-la-Calidad-del-Aire-con-ESP32/assets/73721708/b16e8f92-97fa-4ba3-abb4-de1d8445293a)
 
 Este enfoque de corte láser en MDF no solo cumplió con nuestros requisitos de presentación, sino que también demostró ser una alternativa eficaz y económica al diseño inicial en 3D. La flexibilidad ofrecida por la tecnología de corte láser permitió una ejecución precisa y rápida, contribuyendo significativamente al éxito general de nuestro proyecto.
+
+![WhatsApp Image 2023-11-29 at 01 17 12_917095d8](https://github.com/BreanMS/AirGuard-Monitoreo-de-la-Calidad-del-Aire-con-ESP32/assets/73721708/02cc55ff-7fff-4b9c-9a04-79f83bab197d)
